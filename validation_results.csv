@@ -1,0 +1,7 @@
+test_id,description,expected,observed,result,details
+T01,Normal input,NORMAL,NORMAL,PASS,Value is within threshold
+T02,Missing value,INVALID,INVALID,PASS,Missing or empty field: value
+T03,Unsupported sensor,INVALID,INVALID,PASS,Unsupported sensor type
+T04,Value equals threshold,NORMAL,NORMAL,PASS,Value is within threshold
+T05,Value exceeds threshold,ALERT,ALERT,PASS,Value exceeds threshold
+T06,Non-numeric value,INVALID,INVALID,PASS,Value or threshold is not numeric
